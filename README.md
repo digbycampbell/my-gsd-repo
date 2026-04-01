@@ -9,18 +9,29 @@ This is a **git submodule** designed to be mounted directly at `.claude/` in any
 ## How to Add to a Project
 
 ```bash
-# Remove any existing .claude/ tracked files first (e.g. settings.json)
-git rm -r --cached .claude/
-
-# Add this repo as a submodule AT the project root (so .claude/ lands correctly)
-git submodule add https://github.com/digbycampbell/my-gsd-repo.git .
-
-# Or if you want the submodule nested, mount it so .claude/ from this repo
-# maps to .claude/ in your project — see notes below.
+# 1. Add this repo as a submodule at gsd/ in your project root
+git submodule add https://github.com/digbycampbell/my-gsd-repo.git gsd
 git submodule update --init --recursive
+
+# 2. Create symlinks so Claude Code discovers commands and agents
+mkdir -p .claude/commands
+ln -s ../gsd/.claude/agents .claude/agents
+ln -s ../../gsd/.claude/commands/gsd .claude/commands/gsd
 ```
 
-> **Note:** The submodule should be added such that this repo's root sits at your project root, making `.claude/` from this repo become `.claude/` in your project. All slash commands (`/gsd:*`), agents, and hooks will then be discovered automatically by Claude Code.
+Then merge the GSD hooks from `gsd/.claude/settings.json` into your project's `.claude/settings.json`, updating paths to use `gsd/.claude/hooks/` — for example:
+
+```json
+{
+  "hooks": {
+    "PostToolUse": [{ "matcher": "Bash|Edit|Write|MultiEdit|Agent|Task", "hooks": [{ "type": "command", "command": "node gsd/.claude/hooks/gsd-context-monitor.js", "timeout": 10 }] }],
+    "PreToolUse": [{ "matcher": "Write|Edit", "hooks": [{ "type": "command", "command": "node gsd/.claude/hooks/gsd-prompt-guard.js", "timeout": 5 }] }]
+  },
+  "statusLine": { "type": "command", "command": "node gsd/.claude/hooks/gsd-statusline.js" }
+}
+```
+
+Your existing `.claude/settings.json` and any other `.claude/` files are left untouched — GSD is added alongside them, not in place of them.
 
 ## What's Inside `.claude/`
 

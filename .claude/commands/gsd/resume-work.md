@@ -22,11 +22,11 @@ Routes to the resume-project workflow which handles:
   </objective>
 
 <execution_context>
-@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/resume-project.md
+@gsd/.claude/get-shit-done/workflows/resume-project.md
 </execution_context>
 
 <process>
-**Follow the resume-project workflow** from `@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/resume-project.md`.
+**Follow the resume-project workflow** from `@gsd/.claude/get-shit-done/workflows/resume-project.md`.
 
 The workflow handles all resumption logic including:
 

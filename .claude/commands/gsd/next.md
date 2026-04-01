@@ -16,9 +16,9 @@ Designed for rapid multi-project workflows where remembering which phase/step yo
 </objective>
 
 <execution_context>
-@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/next.md
+@gsd/.claude/get-shit-done/workflows/next.md
 </execution_context>
 
 <process>
-Execute the next workflow from @C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/next.md end-to-end.
+Execute the next workflow from @gsd/.claude/get-shit-done/workflows/next.md end-to-end.
 </process>

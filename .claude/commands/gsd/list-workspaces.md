@@ -10,10 +10,10 @@ Scan `~/gsd-workspaces/` for workspace directories containing `WORKSPACE.md` man
 </objective>
 
 <execution_context>
-@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/list-workspaces.md
-@C:/devs/my-gsd-repo/.claude/get-shit-done/references/ui-brand.md
+@gsd/.claude/get-shit-done/workflows/list-workspaces.md
+@gsd/.claude/get-shit-done/references/ui-brand.md
 </execution_context>
 
 <process>
-Execute the list-workspaces workflow from @C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/list-workspaces.md end-to-end.
+Execute the list-workspaces workflow from @gsd/.claude/get-shit-done/workflows/list-workspaces.md end-to-end.
 </process>

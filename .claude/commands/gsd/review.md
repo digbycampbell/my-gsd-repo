@@ -19,7 +19,7 @@ planning via /gsd:plan-phase --reviews.
 </objective>
 
 <execution_context>
-@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/review.md
+@gsd/.claude/get-shit-done/workflows/review.md
 </execution_context>
 
 <context>
@@ -33,5 +33,5 @@ Phase number: extracted from $ARGUMENTS (required)
 </context>
 
 <process>
-Execute the review workflow from @C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/review.md end-to-end.
+Execute the review workflow from @gsd/.claude/get-shit-done/workflows/review.md end-to-end.
 </process>

@@ -11,9 +11,9 @@ Generate a structured SESSION_REPORT.md document capturing session outcomes, wor
 </objective>
 
 <execution_context>
-@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/session-report.md
+@gsd/.claude/get-shit-done/workflows/session-report.md
 </execution_context>
 
 <process>
-Execute the session-report workflow from @C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/session-report.md end-to-end.
+Execute the session-report workflow from @gsd/.claude/get-shit-done/workflows/session-report.md end-to-end.
 </process>

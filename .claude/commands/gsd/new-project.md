@@ -29,14 +29,14 @@ Initialize a new project through unified flow: questioning → research (optiona
 </objective>
 
 <execution_context>
-@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/new-project.md
-@C:/devs/my-gsd-repo/.claude/get-shit-done/references/questioning.md
-@C:/devs/my-gsd-repo/.claude/get-shit-done/references/ui-brand.md
-@C:/devs/my-gsd-repo/.claude/get-shit-done/templates/project.md
-@C:/devs/my-gsd-repo/.claude/get-shit-done/templates/requirements.md
+@gsd/.claude/get-shit-done/workflows/new-project.md
+@gsd/.claude/get-shit-done/references/questioning.md
+@gsd/.claude/get-shit-done/references/ui-brand.md
+@gsd/.claude/get-shit-done/templates/project.md
+@gsd/.claude/get-shit-done/templates/requirements.md
 </execution_context>
 
 <process>
-Execute the new-project workflow from @C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/new-project.md end-to-end.
+Execute the new-project workflow from @gsd/.claude/get-shit-done/workflows/new-project.md end-to-end.
 Preserve all workflow gates (validation, approvals, commits, routing).
 </process>

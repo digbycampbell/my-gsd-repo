@@ -12,8 +12,8 @@ Read all files referenced by the invoking prompt's execution_context before star
 Ensure config exists and load current state:
 
 ```bash
-node "C:/devs/my-gsd-repo/.claude/get-shit-done/bin/gsd-tools.cjs" config-ensure-section
-INIT=$(node "C:/devs/my-gsd-repo/.claude/get-shit-done/bin/gsd-tools.cjs" state load)
+node "gsd/.claude/get-shit-done/bin/gsd-tools.cjs" config-ensure-section
+INIT=$(node "gsd/.claude/get-shit-done/bin/gsd-tools.cjs" state load)
 if [[ "$INIT" == @file:* ]]; then INIT=$(cat "${INIT#@file:}"); fi
 ```
 

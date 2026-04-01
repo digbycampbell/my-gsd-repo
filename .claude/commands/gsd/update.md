@@ -19,11 +19,11 @@ Routes to the update workflow which handles:
 </objective>
 
 <execution_context>
-@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/update.md
+@gsd/.claude/get-shit-done/workflows/update.md
 </execution_context>
 
 <process>
-**Follow the update workflow** from `@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/update.md`.
+**Follow the update workflow** from `@gsd/.claude/get-shit-done/workflows/update.md`.
 
 The workflow handles all logic including:
 1. Installed version detection (local/global)

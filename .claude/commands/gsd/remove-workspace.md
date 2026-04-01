@@ -17,10 +17,10 @@ Remove a workspace directory after confirmation. For worktree strategy, runs `gi
 </objective>
 
 <execution_context>
-@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/remove-workspace.md
-@C:/devs/my-gsd-repo/.claude/get-shit-done/references/ui-brand.md
+@gsd/.claude/get-shit-done/workflows/remove-workspace.md
+@gsd/.claude/get-shit-done/references/ui-brand.md
 </execution_context>
 
 <process>
-Execute the remove-workspace workflow from @C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/remove-workspace.md end-to-end.
+Execute the remove-workspace workflow from @gsd/.claude/get-shit-done/workflows/remove-workspace.md end-to-end.
 </process>

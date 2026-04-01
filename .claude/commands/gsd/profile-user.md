@@ -19,8 +19,8 @@ Routes to the profile-user workflow which orchestrates the full flow: consent ga
 </objective>
 
 <execution_context>
-@C:/devs/my-gsd-repo/.claude/get-shit-done/workflows/profile-user.md
-@C:/devs/my-gsd-repo/.claude/get-shit-done/references/ui-brand.md
+@gsd/.claude/get-shit-done/workflows/profile-user.md
+@gsd/.claude/get-shit-done/references/ui-brand.md
 </execution_context>
 
 <context>
